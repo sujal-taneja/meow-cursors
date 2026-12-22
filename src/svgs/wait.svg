@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="7.5" fill="{{base}}" stroke="{{surface1}}" stroke-width="2.1"/>
+  <g transform="rotate({{rot}} 12 12)">
+    <path d="M12 4.5A7.5 7.5 0 0 1 19.5 12" fill="none" stroke="{{accent}}" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <circle cx="12" cy="12" r="2.0" fill="{{accent}}"/>
+</svg>

@@ -1,0 +1,172 @@
+{
+  "sizes": [24, 32, 48, 64],
+  "cursors": {
+    "default": {
+      "hotspot": [0.1875, 0.1333],
+      "symlinks": ["left_ptr", "arrow", "top_left_arrow", "right_ptr"],
+      "win_role": "pointer"
+    },
+    "pointer": {
+      "hotspot": [0.3654, 0.1731],
+      "symlinks": [
+        "hand",
+        "hand1",
+        "hand2",
+        "pointing_hand",
+        "9d800788f1b08800ae810202380a0822",
+        "e29285e634086352946a0e7090d73106"
+      ],
+      "win_role": "link"
+    },
+    "grab": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["openhand", "5aca4d189052212118709018842178c0"]
+    },
+    "grabbing": {
+      "hotspot": [0.5, 0.5385],
+      "symlinks": [
+        "closedhand",
+        "dnd-move",
+        "dnd-none",
+        "4498f0e0c1937ffe01fd06f973665830",
+        "9081237383d90e509aa00f00170e968f"
+      ]
+    },
+    "text": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["xterm", "ibeam", "vertical-text"],
+      "win_role": "text"
+    },
+    "crosshair": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["cross", "tcross", "plus", "cell"],
+      "win_role": "cross"
+    },
+    "move": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["fleur", "all-scroll", "size_all"],
+      "win_role": "move"
+    },
+    "ew-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": [
+        "sb_h_double_arrow",
+        "h_double_arrow",
+        "size_hor",
+        "left_side",
+        "right_side",
+        "w-resize",
+        "e-resize",
+        "028006030e0e7ebffc7f7070c0600140"
+      ],
+      "win_role": "horz"
+    },
+    "ns-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": [
+        "sb_v_double_arrow",
+        "v_double_arrow",
+        "size_ver",
+        "top_side",
+        "bottom_side",
+        "n-resize",
+        "s-resize",
+        "00008160000006810000408080010102"
+      ],
+      "win_role": "vert"
+    },
+    "nwse-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": [
+        "bd_double_arrow",
+        "size_fdiag",
+        "top_left_corner",
+        "bottom_right_corner",
+        "nw-resize",
+        "se-resize",
+        "c7088f0f3e6c8088236ef8e1e3e70000"
+      ],
+      "win_role": "dgn1"
+    },
+    "nesw-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": [
+        "fd_double_arrow",
+        "size_bdiag",
+        "top_right_corner",
+        "bottom_left_corner",
+        "ne-resize",
+        "sw-resize",
+        "fcf1c3c7cd4491d801f1e1c78f100000"
+      ],
+      "win_role": "dgn2"
+    },
+    "col-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["split_h"]
+    },
+    "row-resize": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": ["split_v"]
+    },
+    "zoom-in": {
+      "hotspot": [0.4375, 0.4375],
+      "symlinks": ["f41c0e382c94c0958e07017e42b00462"]
+    },
+    "zoom-out": {
+      "hotspot": [0.4375, 0.4375],
+      "symlinks": ["f41c0e382c94c0958e07017e42b00463"]
+    },
+    "not-allowed": {
+      "hotspot": [0.5, 0.5],
+      "symlinks": [
+        "no-drop",
+        "crossed_circle",
+        "circle",
+        "forbidden",
+        "dnd-no-drop",
+        "03b6e0fcb3499374a867c041f52298f0"
+      ],
+      "win_role": "unavailiable"
+    },
+    "help": {
+      "hotspot": [0.1875, 0.1333],
+      "symlinks": ["question_arrow", "whats_this", "d9ce0ab605698f320427677b458ad60b"],
+      "win_role": "help"
+    },
+    "copy": {
+      "hotspot": [0.1875, 0.1333],
+      "symlinks": ["dnd-copy", "1081e37283d90000800003c07f3ef6bf"]
+    },
+    "alias": {
+      "hotspot": [0.1875, 0.1333],
+      "symlinks": ["link", "dnd-link", "3085a0e285430894940527032f8b26df"]
+    },
+    "context-menu": {
+      "hotspot": [0.1875, 0.1333],
+      "symlinks": []
+    },
+    "progress": {
+      "hotspot": [0.1875, 0.1333],
+      "frames": 8,
+      "delay_ms": 75,
+      "rotate_origin": [17.5, 17.5],
+      "symlinks": [
+        "left_ptr_watch",
+        "half-busy",
+        "08e8e1c95fe2fc01f976f1e063a24ccd",
+        "3ecb610c1bf2410f44200f48c40d3599",
+        "9116a3ea924ed2162ecab71ba103b17f"
+      ],
+      "win_role": "work"
+    },
+    "wait": {
+      "hotspot": [0.5, 0.5],
+      "frames": 8,
+      "delay_ms": 75,
+      "rotate_origin": [12, 12],
+      "symlinks": ["watch"],
+      "win_role": "busy"
+    }
+  }
+}

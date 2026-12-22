@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <g transform="rotate(0 12 12)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M12 4.5V19.5M3.5 12H9.0M6.5 9L3.5 12L6.5 15M15.0 12H20.5M17.5 9L20.5 12L17.5 15" stroke="{{base}}" stroke-width="4.2"/>
+    <path d="M12 4.5V19.5M3.5 12H9.0M6.5 9L3.5 12L6.5 15M15.0 12H20.5M17.5 9L20.5 12L17.5 15" stroke="{{accent}}" stroke-width="1.9"/>
+  </g>
+</svg>
