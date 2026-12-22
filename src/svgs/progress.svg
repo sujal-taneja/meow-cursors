@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <path d="M4.5 3.5C4.5 2.85 5.28 2.52 5.75 2.98L16.35 13.35C16.95 13.94 16.53 14.95 15.7 14.95L10.75 14.95C10.35 14.95 9.97 15.1 9.68 15.37L6.12 18.62C5.48 19.2 4.5 18.75 4.5 17.9Z" fill="{{base}}" stroke="{{accent}}" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="17.5" cy="17.5" r="4.4" fill="{{base}}" stroke="{{surface1}}" stroke-width="1.6"/>
+  <g transform="rotate({{rot}} 17.5 17.5)">
+    <path d="M17.5 13.1A4.4 4.4 0 0 1 21.9 17.5" fill="none" stroke="{{accent}}" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+</svg>

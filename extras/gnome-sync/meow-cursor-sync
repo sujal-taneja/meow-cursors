@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+DARK_THEME="${MEOW_DARK_THEME:-Meow-Mocha-Mauve}"
+LIGHT_THEME="${MEOW_LIGHT_THEME:-Meow-Latte-Gray}"
+
+apply_for_scheme() {
+  local scheme="$1"
+  if [[ "$scheme" == *"prefer-dark"* ]]; then
+    gsettings set org.gnome.desktop.interface cursor-theme "$DARK_THEME"
+  else
+    gsettings set org.gnome.desktop.interface cursor-theme "$LIGHT_THEME"
+  fi
+}
+
+apply_for_scheme "$(gsettings get org.gnome.desktop.interface color-scheme)"
+
+gsettings monitor org.gnome.desktop.interface color-scheme | while read -r _line; do
+  apply_for_scheme "$_line"
+done

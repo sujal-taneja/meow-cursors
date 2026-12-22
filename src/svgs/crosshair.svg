@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <g stroke-linecap="round" fill="none">
+    <path d="M12 3.5V9.0M12 15.0V20.5M3.5 12H9.0M15.0 12H20.5" stroke="{{base}}" stroke-width="4.2"/>
+    <path d="M12 3.5V9.0M12 15.0V20.5M3.5 12H9.0M15.0 12H20.5" stroke="{{accent}}" stroke-width="1.9"/>
+    <circle cx="12" cy="12" r="1.4" fill="{{accent}}" stroke="{{base}}" stroke-width="0.9"/>
+  </g>
+</svg>
